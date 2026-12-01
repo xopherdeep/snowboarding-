@@ -1,0 +1,6 @@
+{
+  "name": "1080° Snowboarding",
+  "description": "3D in-browser snowboarding game inspired by 1080° with downhill racing, trick combos, halfpipes, custom boarders, and high-speed mountain action.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
